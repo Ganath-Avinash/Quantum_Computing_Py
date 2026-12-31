@@ -1,29 +1,21 @@
-# Quantum Computing - Python - Qiskit
-Qubits &amp; Me
+# Quantum computing with Qiskit
 
-This repository contains my Quantum Computing Py problems, implemented using Python and Qiskit.
+**First steps with qubits: build a circuit, run it on a simulator, look at the result.**
 
-## Contents
+| Exercise | What it covers |
+|---|---|
+| [1](Exercise_1/Ex1.ipynb) | Bits and qubits, X, H and CNOT gates, measurement, and a Bell state (two linked qubits) on the Aer simulator |
+| [2](Exercise_2/Ex2.ipynb) | A qubit as a point on the Bloch sphere, and what the Pauli and Hadamard gates do to it |
 
-- Python programs for Quantum Computing problems using Qiskit
-- Quantum circuit creation and visualization
-- Basic quantum gates such as X, H, and CNOT
-- Bell State construction
-- Qubit measurement and analysis
-- Quantum circuit simulation using Aer Simulator
-- Comparison of classical bits and quantum bits
-- PDF document containing the workshop problems, aims, programs, and outputs
+Each folder also has the worksheet as a PDF, with the aim, code and output.
 
-## Technologies Used
-
-- Python
-- Qiskit
-- Qiskit Aer
-
-## Installation
+## Run it
 
 ```bash
-pip install qiskit qiskit-aer
+pip install qiskit qiskit-aer matplotlib jupyter
+jupyter notebook
 ```
 
-Used Via VS Code
+My larger quantum project is [Qrious](https://github.com/Ganath-Avinash/Quantum_CAPS), a learning platform built with a team of four.
+
+Coursework by [Ganath Avinash](https://github.com/Ganath-Avinash), B.Tech Computer Science, Amrita Vishwa Vidyapeetham, Chennai.
